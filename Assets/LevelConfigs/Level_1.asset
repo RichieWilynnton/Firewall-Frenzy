@@ -1,0 +1,213 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e70aff6edc1a4f89a72b2a9314e4ee0, type: 3}
+  m_Name: Level_1
+  m_EditorClassIdentifier: Assembly-CSharp::LevelConfig
+  levelName: Level 1
+  levelNumber: 1
+  sceneIndex: 1
+  previewImage: {fileID: 3119020103343890530, guid: cfef7a7cabd9a4616847cf1cc761703d, type: 3}
+  description: A new level
+  introDialogueLines:
+  - Hey you!
+  - Looks like you're new around here...
+  - I'm the firewall of this system, This place has been under my protection for
+    many years...
+  - I'm getting old... I need your help.
+  - These malware attacks are getting out of hand, I can't hold them off myself.
+  - Each piece of malware will attempt to  infiltrate the core; we must neutralize
+    them before they succeed.
+  - "Each one has a word on it.\nType them out \u2014 letter by letter \u2014 and
+    they'll be banished!"
+  - 'One more thing... '
+  - 'As you kill more enemies, the debugger meter fills up. Once it''s full, you
+    can... '
+  - Oh shoot, here they come! Don't let them get close!
+  waves:
+  - enemySpawns:
+    - enemies:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 7221726038015763864, guid: 3a0e048f1e9c5454a849fc04fe976316, type: 3}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      randomizeLanes: 0
+    - enemies:
+      - {fileID: 0}
+      - {fileID: 7368895041138555059, guid: c71920401915d4b5b894b78a434b20d3, type: 3}
+      - {fileID: 0}
+      - {fileID: 7368895041138555059, guid: c71920401915d4b5b894b78a434b20d3, type: 3}
+      - {fileID: 0}
+      - {fileID: 7368895041138555059, guid: c71920401915d4b5b894b78a434b20d3, type: 3}
+      - {fileID: 0}
+      randomizeLanes: 0
+    - enemies:
+      - {fileID: 7368895041138555059, guid: c71920401915d4b5b894b78a434b20d3, type: 3}
+      - {fileID: 0}
+      - {fileID: 7368895041138555059, guid: c71920401915d4b5b894b78a434b20d3, type: 3}
+      - {fileID: 0}
+      - {fileID: 7368895041138555059, guid: c71920401915d4b5b894b78a434b20d3, type: 3}
+      - {fileID: 0}
+      - {fileID: 7368895041138555059, guid: c71920401915d4b5b894b78a434b20d3, type: 3}
+      randomizeLanes: 0
+    spawnInterval: 3
+    waveType: 0
+    difficulty: 0
+    uiSpawns: []
+  - enemySpawns:
+    - enemies:
+      - {fileID: 0}
+      - {fileID: 7368895041138555059, guid: c71920401915d4b5b894b78a434b20d3, type: 3}
+      - {fileID: 0}
+      - {fileID: 7368895041138555059, guid: c71920401915d4b5b894b78a434b20d3, type: 3}
+      - {fileID: 0}
+      - {fileID: 7368895041138555059, guid: c71920401915d4b5b894b78a434b20d3, type: 3}
+      - {fileID: 0}
+      randomizeLanes: 0
+    - enemies:
+      - {fileID: 0}
+      - {fileID: 7368895041138555059, guid: c71920401915d4b5b894b78a434b20d3, type: 3}
+      - {fileID: 7368895041138555059, guid: c71920401915d4b5b894b78a434b20d3, type: 3}
+      - {fileID: 0}
+      - {fileID: 7368895041138555059, guid: c71920401915d4b5b894b78a434b20d3, type: 3}
+      - {fileID: 0}
+      - {fileID: 7368895041138555059, guid: c71920401915d4b5b894b78a434b20d3, type: 3}
+      randomizeLanes: 1
+    - enemies:
+      - {fileID: 0}
+      - {fileID: 7368895041138555059, guid: c71920401915d4b5b894b78a434b20d3, type: 3}
+      - {fileID: 7368895041138555059, guid: c71920401915d4b5b894b78a434b20d3, type: 3}
+      - {fileID: 7368895041138555059, guid: c71920401915d4b5b894b78a434b20d3, type: 3}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 7368895041138555059, guid: c71920401915d4b5b894b78a434b20d3, type: 3}
+      randomizeLanes: 1
+    - enemies:
+      - {fileID: 7368895041138555059, guid: c71920401915d4b5b894b78a434b20d3, type: 3}
+      - {fileID: 0}
+      - {fileID: 7368895041138555059, guid: c71920401915d4b5b894b78a434b20d3, type: 3}
+      - {fileID: 0}
+      - {fileID: 7368895041138555059, guid: c71920401915d4b5b894b78a434b20d3, type: 3}
+      - {fileID: 0}
+      - {fileID: 7368895041138555059, guid: c71920401915d4b5b894b78a434b20d3, type: 3}
+      randomizeLanes: 0
+    spawnInterval: 3
+    waveType: 0
+    difficulty: 0
+    uiSpawns: []
+  - enemySpawns:
+    - enemies:
+      - {fileID: 7368895041138555059, guid: 770f05d821a334945a01df4b3f8314f6, type: 3}
+      - {fileID: 0}
+      - {fileID: 7368895041138555059, guid: 770f05d821a334945a01df4b3f8314f6, type: 3}
+      - {fileID: 0}
+      - {fileID: 7368895041138555059, guid: 770f05d821a334945a01df4b3f8314f6, type: 3}
+      - {fileID: 0}
+      - {fileID: 7368895041138555059, guid: 770f05d821a334945a01df4b3f8314f6, type: 3}
+      randomizeLanes: 0
+    - enemies:
+      - {fileID: 7368895041138555059, guid: 770f05d821a334945a01df4b3f8314f6, type: 3}
+      - {fileID: 7368895041138555059, guid: 770f05d821a334945a01df4b3f8314f6, type: 3}
+      - {fileID: 7368895041138555059, guid: 770f05d821a334945a01df4b3f8314f6, type: 3}
+      - {fileID: 0}
+      - {fileID: 7368895041138555059, guid: 770f05d821a334945a01df4b3f8314f6, type: 3}
+      - {fileID: 7368895041138555059, guid: 770f05d821a334945a01df4b3f8314f6, type: 3}
+      - {fileID: 7368895041138555059, guid: 770f05d821a334945a01df4b3f8314f6, type: 3}
+      randomizeLanes: 0
+    - enemies:
+      - {fileID: 7368895041138555059, guid: 770f05d821a334945a01df4b3f8314f6, type: 3}
+      - {fileID: 7368895041138555059, guid: 770f05d821a334945a01df4b3f8314f6, type: 3}
+      - {fileID: 7368895041138555059, guid: 770f05d821a334945a01df4b3f8314f6, type: 3}
+      - {fileID: 7368895041138555059, guid: 770f05d821a334945a01df4b3f8314f6, type: 3}
+      - {fileID: 7368895041138555059, guid: 770f05d821a334945a01df4b3f8314f6, type: 3}
+      - {fileID: 0}
+      - {fileID: 7368895041138555059, guid: 770f05d821a334945a01df4b3f8314f6, type: 3}
+      randomizeLanes: 0
+    spawnInterval: 3
+    waveType: 1
+    difficulty: 0
+    uiSpawns: []
+  - enemySpawns:
+    - enemies:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 7368895041138555059, guid: 6a4194c8c9c6d4ef284ad72b79306f3b, type: 3}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      randomizeLanes: 1
+    - enemies:
+      - {fileID: 2396555727994618039, guid: 50fc39bdc0c5f416bb0cdef6616c8d80, type: 3}
+      - {fileID: 0}
+      - {fileID: 2396555727994618039, guid: 50fc39bdc0c5f416bb0cdef6616c8d80, type: 3}
+      - {fileID: 0}
+      - {fileID: 2396555727994618039, guid: 50fc39bdc0c5f416bb0cdef6616c8d80, type: 3}
+      - {fileID: 0}
+      - {fileID: 2396555727994618039, guid: 50fc39bdc0c5f416bb0cdef6616c8d80, type: 3}
+      randomizeLanes: 0
+    - enemies:
+      - {fileID: 0}
+      - {fileID: 2396555727994618039, guid: 50fc39bdc0c5f416bb0cdef6616c8d80, type: 3}
+      - {fileID: 0}
+      - {fileID: 2396555727994618039, guid: 50fc39bdc0c5f416bb0cdef6616c8d80, type: 3}
+      - {fileID: 0}
+      - {fileID: 2396555727994618039, guid: 50fc39bdc0c5f416bb0cdef6616c8d80, type: 3}
+      - {fileID: 0}
+      randomizeLanes: 0
+    - enemies:
+      - {fileID: 2396555727994618039, guid: 50fc39bdc0c5f416bb0cdef6616c8d80, type: 3}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 2396555727994618039, guid: 50fc39bdc0c5f416bb0cdef6616c8d80, type: 3}
+      - {fileID: 0}
+      - {fileID: 0}
+      randomizeLanes: 1
+    spawnInterval: 3
+    waveType: 0
+    difficulty: 0
+    uiSpawns: []
+  - enemySpawns:
+    - enemies:
+      - {fileID: 2045384481214280777, guid: fee84d74690bb45d9a3b630ce9143267, type: 3}
+      - {fileID: 2045384481214280777, guid: fee84d74690bb45d9a3b630ce9143267, type: 3}
+      - {fileID: 2045384481214280777, guid: fee84d74690bb45d9a3b630ce9143267, type: 3}
+      - {fileID: 2045384481214280777, guid: fee84d74690bb45d9a3b630ce9143267, type: 3}
+      - {fileID: 2045384481214280777, guid: fee84d74690bb45d9a3b630ce9143267, type: 3}
+      - {fileID: 2045384481214280777, guid: fee84d74690bb45d9a3b630ce9143267, type: 3}
+      - {fileID: 2045384481214280777, guid: fee84d74690bb45d9a3b630ce9143267, type: 3}
+      randomizeLanes: 1
+    - enemies:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 2396555727994618039, guid: 50fc39bdc0c5f416bb0cdef6616c8d80, type: 3}
+      - {fileID: 0}
+      - {fileID: 2396555727994618039, guid: 50fc39bdc0c5f416bb0cdef6616c8d80, type: 3}
+      - {fileID: 2396555727994618039, guid: 50fc39bdc0c5f416bb0cdef6616c8d80, type: 3}
+      - {fileID: 2396555727994618039, guid: 50fc39bdc0c5f416bb0cdef6616c8d80, type: 3}
+      randomizeLanes: 1
+    - enemies:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 2396555727994618039, guid: 50fc39bdc0c5f416bb0cdef6616c8d80, type: 3}
+      - {fileID: 2396555727994618039, guid: 50fc39bdc0c5f416bb0cdef6616c8d80, type: 3}
+      - {fileID: 2396555727994618039, guid: 50fc39bdc0c5f416bb0cdef6616c8d80, type: 3}
+      randomizeLanes: 1
+    spawnInterval: 4.5
+    waveType: 0
+    difficulty: 0
+    uiSpawns: []

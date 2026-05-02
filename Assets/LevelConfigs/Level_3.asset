@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e70aff6edc1a4f89a72b2a9314e4ee0, type: 3}
+  m_Name: Level_3
+  m_EditorClassIdentifier: Assembly-CSharp::LevelConfig
+  levelName: Level 3
+  levelNumber: 3
+  sceneIndex: 3
+  previewImage: {fileID: -2932689265384030458, guid: 87ace291aacff4187986d1c8d81a3ba6, type: 3}
+  description: A new level
+  introDialogueLines:
+  - I can't believe it...
+  - The day has finally come...
+  - 'I thought this malware was merely a myth... '
+  - But he's finally come..
+  - THE ROOTKIT
+  - We don't have time, you have to stop him now!
+  - Legend says the debugger is his biggest weakness, use it whenever you can!
+  waves:
+  - enemySpawns:
+    - enemies:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      randomizeLanes: 0
+    spawnInterval: 1.5
+    waveType: 0
+    difficulty: 0
+    uiSpawns: []
